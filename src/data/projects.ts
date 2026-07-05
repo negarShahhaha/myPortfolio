@@ -4,23 +4,25 @@ export type Project = {
   title: { fa: string; en: string }
   description: { fa: string; en: string }
   tags: string[]
+  image?: string // 👈 جدید (اختیاری)
   github?: string
   demo?: string
 }
 
 export const PROJECTS: Project[] = [
-  {
+{
     title: {
-      fa: 'فروشگاه آنلاین مینیمال',
-      en: 'Minimal Online Store',
+      fa: 'صفحه‌ی محصول فروشگاهی',
+      en: 'E-commerce Product Page',
     },
     description: {
-      fa: 'قالب فروشگاهی سبک و سریع با سبد خرید سمت کلاینت؛ تمرکز روی تجربه‌ی خرید روان و نرخ تبدیل بالا.',
-      en: 'A light, fast store template with a client-side cart; focused on a smooth shopping experience and high conversion.',
+      fa: 'صفحه‌ی محصول یک فروشگاه آنلاین با گالری تصاویر lightbox و سبد خرید تعاملی؛ تمرینی برای تقویت مهارت JavaScript در ساخت رابط‌های پویا.',
+      en: 'An e-commerce product page with a lightbox image gallery and interactive cart; built to sharpen JavaScript skills for dynamic UIs.',
     },
-    tags: ['Next.js', 'TypeScript', 'Tailwind', 'E-commerce'],
-    github: 'https://github.com/your-username/mini-shop',
-    demo: 'https://mini-shop-demo.vercel.app',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    image: '/images/projects/ecommerce.jpg', // 👈 جدید
+    github: 'https://github.com/negarShahhaha/ecommerce',
+    demo: 'https://ecommerce-d32.pages.dev',
   },
   {
     title: {

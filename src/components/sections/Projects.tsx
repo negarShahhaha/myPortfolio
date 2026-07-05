@@ -1,5 +1,7 @@
 'use client'
 
+import Image from 'next/image'
+
 import { useTranslations, useLocale } from 'next-intl'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons'
@@ -29,11 +31,23 @@ export function Projects() {
               className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all hover:-translate-y-1 hover:border-emerald-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-emerald-500/40"
             >
               {/* بنر گرادینت با حرف اول عنوان */}
-              <div className="relative flex h-36 items-center justify-center bg-gradient-to-br from-emerald-500 to-emerald-700">
-                <span className="text-3xl font-bold text-white/90">
-                  {project.title[locale].charAt(0)}
-                </span>
-              </div>
+           {/* اگه عکس داشت نشونش بده، وگرنه بنر گرادینت با حرف اول */}
+<div className="relative h-36 overflow-hidden bg-gradient-to-br from-emerald-500 to-emerald-700">
+  {project.image ? (
+    <Image
+      src={project.image}
+      alt={project.title[locale]}
+      fill
+      className="object-cover"
+    />
+  ) : (
+    <div className="flex h-full items-center justify-center">
+      <span className="text-3xl font-bold text-white/90">
+        {project.title[locale].charAt(0)}
+      </span>
+    </div>
+  )}
+</div>
 
               <div className="flex flex-1 flex-col p-5">
                 {/* عنوان و توضیح از روی زبان فعلی انتخاب می‌شن */}
