@@ -1,16 +1,33 @@
 // هر پروژه دو نسخه متن داره: فارسی (fa) و انگلیسی (en).
 // تگ‌ها و لینک‌ها چون فنی‌ان، مشترک می‌مونن.
+//
+// 👇 پروژه‌ی جدید که اضافه می‌کنی: اگه برای مشتری بوده، فقط با اجازه‌ی خودش اسم و لینکش رو بذار.
+//    خط image رو فقط وقتی فعال کن که فایل عکس توی public/images/projects/ باشه.
 export type Project = {
   title: { fa: string; en: string }
   description: { fa: string; en: string }
   tags: string[]
-  image?: string // 👈 جدید (اختیاری)
+  image?: string
   github?: string
   demo?: string
 }
 
 export const PROJECTS: Project[] = [
-{
+  {
+    title: {
+      fa: 'فروشگاه آنلاین فول‌استک',
+      en: 'Full-stack E-commerce Store',
+    },
+    description: {
+      fa: 'فروشگاه آنلاین با بک‌اند Django و فرانت‌اند Next.js؛ شامل ورود، ثبت‌نام و تأیید با کد یک‌بارمصرف (OTP)، با معماری ماژولار.',
+      en: 'An online store with a Django backend and a Next.js frontend, including login, signup and OTP verification, built on a modular architecture.',
+    },
+    tags: ['Next.js', 'Django', 'TypeScript', 'Auth / OTP'],
+    // image: '/images/projects/ecommerce-store.jpg',
+    // github: 'https://github.com/negarShahhaha/...',
+    // demo: 'https://...',
+  },
+  {
     title: {
       fa: 'صفحه‌ی محصول فروشگاهی',
       en: 'E-commerce Product Page',
@@ -20,34 +37,8 @@ export const PROJECTS: Project[] = [
       en: 'An e-commerce product page with a lightbox image gallery and interactive cart; built to sharpen JavaScript skills for dynamic UIs.',
     },
     tags: ['HTML', 'CSS', 'JavaScript'],
-    image: '/images/projects/ecommerce.jpg', // 👈 جدید
+    image: '/images/projects/ecommerce.jpg',
     github: 'https://github.com/negarShahhaha/ecommerce',
     demo: 'https://ecommerce-d32.pages.dev',
-  },
-  {
-    title: {
-      fa: 'داشبورد تحلیل فروش',
-      en: 'Sales Analytics Dashboard',
-    },
-    description: {
-      fa: 'داشبورد نمایش KPIهای فروش با نمودارهای تعاملی؛ همون‌جایی که نگاه کسب‌وکاری و فرانت‌اند به هم می‌رسن.',
-      en: 'A dashboard showing sales KPIs with interactive charts; where business thinking meets front-end.',
-    },
-    tags: ['React', 'Charts', 'Dashboard', 'Data Viz'],
-    github: 'https://github.com/your-username/sales-dashboard',
-    demo: 'https://sales-dashboard-demo.vercel.app',
-  },
-  {
-    title: {
-      fa: 'لندینگ محصول دیجیتال',
-      en: 'Digital Product Landing',
-    },
-    description: {
-      fa: 'صفحه‌ی فرود واکنش‌گرا برای یک محصول SaaS با تمرکز روی کپی‌رایتینگ و دکمه‌های دعوت‌به‌اقدام مؤثر.',
-      en: 'A responsive landing page for a SaaS product, focused on copywriting and effective call-to-action buttons.',
-    },
-    tags: ['Next.js', 'Tailwind', 'Landing', 'SEO'],
-    github: 'https://github.com/your-username/saas-landing',
-    demo: 'https://saas-landing-demo.vercel.app',
   },
 ]

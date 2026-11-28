@@ -53,15 +53,17 @@ export function Hero() {
               <FontAwesomeIcon icon={faArrowDown} className="text-[14px]" />
               {t('viewProjects')}
             </Button>
-            <Button href="#contact" variant="secondary">
+            <Button href="#contact" variant="primary">
               <FontAwesomeIcon icon={faPaperPlane} className="text-[14px]" />
               {t('contactMe')}
             </Button>
           </div>
 
-          {/* دکمه‌ی دانلود رزومه، یه ردیف پایین‌تر */}
+          {/* دکمه‌ی دانلود رزومه، یه ردیف پایین‌تر.
+              ⚠️ اسم فایل باید دقیقاً مثل public/Resume.pdf (با R بزرگ) باشه؛
+              روی سرور حروف بزرگ و کوچک فرق دارن و resume.pdf خطای ۴۰۴ می‌داد. */}
           <div className="mt-4 flex justify-center">
-            <Button href="/resume.pdf" download variant="secondary">
+            <Button href="/Resume.pdf" download variant="secondary">
               <FontAwesomeIcon icon={faDownload} className="text-[14px]" />
               {t('downloadResume')}
             </Button>

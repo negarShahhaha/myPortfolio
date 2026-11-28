@@ -8,9 +8,7 @@ import { faPaperPlane, faCircleCheck, faSpinner } from '@fortawesome/free-solid-
 import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Button } from '@/components/ui/Button'
-
-// 👇 این رو با فرم‌آی‌دی واقعی خودت از Formspree عوض کن
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xpzabcde'
+import { FORMSPREE_ENDPOINT } from '@/data/site'
 
 type FormState = { name: string; email: string; message: string }
 type Errors = Partial<Record<keyof FormState, string>>

@@ -7,11 +7,11 @@
     "contact": "Contact"
   },
   "hero": {
-    "badge": "Open to new projects & collaborations",
+    "badge": "Available for remote, part-time work",
     "greeting": "Hi, I'm",
     "name": "Negar Shahhosseini",
     "suffix": "",
-    "description": "Business management graduate and front-end developer — where business thinking meets clean code, especially in e-commerce and digital products.",
+    "description": "Next.js front-end developer with a business management background. I build bilingual e-commerce websites designed to sell.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me",
     "downloadResume": "Download Resume"
@@ -19,27 +19,27 @@
   "about": {
     "eyebrow": "About Me",
     "title": "Between business and code",
-    "description": "My path started with business management, but my love for building things led me into front-end development. Now I keep both together: I understand the product, and I can build it.",
+    "description": "My path started with business management, and my love for building things led me into front-end development. Now I keep both together: I understand the product, and I can build it.",
     "card1Title": "Business background",
-    "card1Text": "I studied business management and learned to see products through the lens of market, users, and profitability.",
+    "card1Text": "I'm studying business management and have learned to see products through the lens of market, users, and profitability.",
     "card2Title": "Technical skills",
-    "card2Text": "I build interfaces with React and Next.js that are fast, clean, and reliable.",
+    "card2Text": "I build bilingual (Persian/English) interfaces with React and Next.js that are fast, clean, and reliable.",
     "card3Title": "What sets me apart",
     "card3Text": "When a developer also speaks the language of business, technical decisions get smarter."
   },
-"skills": {
+  "skills": {
     "eyebrow": "Skills",
     "title": "What I work with",
-    "description": "A mix of technical and business skills — this variety helps me see the product more completely.",
+    "description": "A mix of technical and business skills; this variety helps me see the product more completely.",
     "frontend": "Frontend",
     "business": "Business & Product",
     "tools": "Tools",
-    "soft": "Soft Skills"
+    "soft": "Languages & Collaboration"
   },
   "projects": {
     "eyebrow": "Projects",
     "title": "Things I've built",
-    "description": "A few of the projects I've worked on. Each one was a step toward learning and getting better.",
+    "description": "A selection of projects I've built.",
     "github": "GitHub",
     "demo": "Live Demo"
   },
@@ -51,31 +51,30 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's talk",
-    "description": "For collaborations, projects, or even a simple hello — I'd love to hear from you.",
+    "description": "For part-time collaboration, a project, or just a conversation, I'd love to hear from you.",
     "nameLabel": "Name",
     "namePlaceholder": "Your name",
     "emailLabel": "Email",
     "messageLabel": "Message",
-    "messagePlaceholder": "What's on your mind?",
+    "messagePlaceholder": "What would you like to work on?",
     "send": "Send Message",
     "sending": "Sending…",
     "successTitle": "Your message was sent!",
-    "successText": "Thanks for reaching out, I'll get back to you soon.",
+    "successText": "Thanks for reaching out; I'll get back to you soon.",
     "errorText": "Something went wrong. Please try again or email me directly.",
     "errName": "Please enter your name.",
     "errEmailRequired": "Email is required.",
     "errEmailInvalid": "Invalid email format.",
-    "errMessage": "Write a short message 🙂"
-  }
-  ,
+    "errMessage": "Please write a short message."
+  },
   "footer": {
     "role": "Front-end Developer · Passionate about business & digital products",
     "rights": "All rights reserved.",
-    "builtWith": "Built with Next.js & love"
+    "builtWith": "Built with Next.js"
   },
-"common": {
+  "common": {
     "fullName": "Negar Shahhosseini",
-    "metaTitle": "Negar Shahhosseini | Front-end Developer",
-    "metaDescription": "Personal portfolio of Negar Shahhosseini; business management graduate and front-end developer."
+    "metaTitle": "Negar Shahhosseini | Front-end Developer (Next.js)",
+    "metaDescription": "Portfolio of Negar Shahhosseini, a Next.js front-end developer and business management student. Bilingual e-commerce and company websites."
   }
 }

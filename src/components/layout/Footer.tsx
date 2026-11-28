@@ -7,11 +7,12 @@ import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 
 import { Container } from '@/components/ui/Container'
+import { CONTACT_EMAIL } from '@/data/site'
 
 const SOCIALS: { href: string; label: string; icon: IconDefinition }[] = [
   { href: 'https://github.com/negarShahhaha', label: 'GitHub', icon: faGithub },
   { href: 'https://www.linkedin.com/in/negar-shahhosini-803541417', label: 'LinkedIn', icon: faLinkedinIn },
-  { href: 'mailto:you@example.com', label: 'Email', icon: faEnvelope },
+  { href: `mailto:${CONTACT_EMAIL}`, label: 'Email', icon: faEnvelope },
 ]
 
 export function Footer() {

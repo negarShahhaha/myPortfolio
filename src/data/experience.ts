@@ -15,54 +15,54 @@ export const TIMELINE: TimelineItem[] = [
       en: 'Front-end Developer (Freelance)',
     },
     org: {
-      fa: 'پروژه‌های شخصی و سفارشی',
-      en: 'Personal & client projects',
+      fa: 'پروژه‌های سفارشی برای مشتری',
+      en: 'Client projects',
     },
     period: {
       fa: '۱۴۰۲ — اکنون',
       en: '2023 — Present',
     },
     description: {
-      fa: 'ساخت رابط‌های کاربری با React و Next.js؛ از لندینگ‌پیج تا داشبورد، با تمرکز روی کیفیت کد و تجربه‌ی کاربری.',
-      en: 'Building UIs with React and Next.js — from landing pages to dashboards, focused on code quality and user experience.',
+      fa: 'ساخت وب‌سایت‌های دوزبانه‌ی شرکتی و فروشگاهی با Next.js و TypeScript، اتصال به API بک‌اند و استقرار روی Cloudflare.',
+      en: 'Building bilingual company and e-commerce websites with Next.js and TypeScript, integrating backend APIs, and deploying on Cloudflare.',
     },
   },
   {
     type: 'education',
     title: {
-      fa: 'کارشناسی مدیریت بازرگانی',
-      en: "Bachelor's in Business Management",
+      fa: 'کارشناسی مدیریت بازرگانی (در حال تحصیل)',
+      en: "Bachelor's in Business Administration (in progress)",
     },
     org: {
-      fa: 'دانشگاه …',
-      en: 'University of …',
+      fa: 'دانشگاه آزاد اسلامی، واحد علوم و تحقیقات',
+      en: 'Islamic Azad University, Science and Research Branch',
     },
     period: {
-      fa: '۱۳۹۹ — ۱۴۰۳',
-      en: '2020 — 2024',
+      fa: '۱۴۰۲ — اکنون',
+      en: '2023 — Present',
     },
     description: {
-      fa: 'تمرکز روی بازاریابی، رفتار مصرف‌کننده و استراتژی؛ همین نگاه الان به تصمیم‌های محصولی‌ام جهت می‌ده.',
-      en: 'Focused on marketing, consumer behavior, and strategy — the same lens that now guides my product decisions.',
+      fa: 'تمرکز روی بازاریابی، رفتار مصرف‌کننده و استراتژی؛ همین نگاه به تصمیم‌های محصولی‌ام جهت می‌دهد.',
+      en: 'Focused on marketing, consumer behavior, and strategy; the same lens that guides my product decisions.',
     },
   },
   {
     type: 'education',
     title: {
-      fa: 'دوره‌های تخصصی فرانت‌اند',
-      en: 'Front-end Specialized Courses',
+      fa: 'یادگیری خودآموز فرانت‌اند',
+      en: 'Self-taught Front-end Development',
     },
     org: {
-      fa: 'یادگیری خودآموز و آنلاین',
-      en: 'Self-taught & online',
+      fa: 'دوره‌های آنلاین و پروژه‌محور',
+      en: 'Online, project-based learning',
     },
     period: {
       fa: '۱۴۰۱ — ۱۴۰۲',
       en: '2022 — 2023',
     },
     description: {
-      fa: 'یادگیری عمیق JavaScript، React و اکوسیستم مدرن وب از طریق ساخت پروژه‌های واقعی.',
-      en: 'Deep learning of JavaScript, React, and the modern web ecosystem through building real projects.',
+      fa: 'یادگیری JavaScript، React و اکوسیستم مدرن وب از طریق ساخت پروژه‌های واقعی.',
+      en: 'Learned JavaScript, React, and the modern web ecosystem by building real projects.',
     },
   },
 ]
