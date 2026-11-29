@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { NextIntlClientProvider, hasLocale } from 'next-intl'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
 
@@ -55,6 +55,9 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) {
     notFound()
   }
+
+  // زبان رو برای ساخت صفحه‌های ثابت فعال می‌کنیم
+  setRequestLocale(locale)
 
   // جهت صفحه: فارسی راست‌چین، بقیه چپ‌چین
   const dir = locale === 'fa' ? 'rtl' : 'ltr'
